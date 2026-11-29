@@ -1,0 +1,14 @@
+asset_tag,serial,assigned_user,model,purchase_date,warranty_end,status
+AT-DT001,DT001,dr.smith@example-dental.test,Dell OptiPlex 7010,2024-01-15,2027-01-15,active
+AT-LT001,LT001,dr.jones@example-dental.test,Dell Latitude 5540,2024-02-01,2027-02-01,active
+AT-LT002,LT002,hygienist@example-dental.test,Dell Latitude 5540,2023-11-01,2026-11-01,active
+AT-DT002,DT002,dr.jones@example-dental.test,Dell OptiPlex 7010,2024-03-01,2027-03-01,active
+AT-DT003,DT003,dr.lee@example-dental.test,Dell OptiPlex 7010,2024-04-01,2027-04-01,active
+AT-LT003,LT003,assistant@example-dental.test,MacBook Pro 14,2024-05-01,2027-05-01,active
+AT-DT004,DT004,dr.patel@example-dental.test,Dell OptiPlex 7010,2024-06-01,2027-06-01,active
+AT-LT004,LT004,dr.jones@example-dental.test,Dell Latitude 5540,2024-07-01,2027-01-15,active
+AT-DT005,DT005,dr.nguyen@example-dental.test,Dell OptiPlex 7010,2024-08-01,2027-08-01,active
+AT-DT006,DT006,dr.wilson@example-dental.test,Dell OptiPlex 7010,2023-01-15,2026-01-15,retired
+AT-SPARE1,SPARE001,,Dell Latitude 5540,2023-06-01,2026-06-01,spare
+AT-DT001-DUP,DT001,duplicate.asset@example-dental.test,Dell OptiPlex 7010,2024-09-01,2027-09-01,active
+AT-BLANK,,blank.serial@example-dental.test,Dell OptiPlex 7010,2024-10-01,2027-10-01,active

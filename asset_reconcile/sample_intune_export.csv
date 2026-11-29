@@ -1,0 +1,13 @@
+Device name,Serial number,Primary user UPN,Last check-in,Compliance,Encrypted,OS,OS version,Ownership
+EX-DENTAL-DT01,DT001,dr.smith@example-dental.test,2026-11-27 09:15:00,Compliant,True,Windows 11,23H2,Corporate
+EX-DENTAL-LT01,LT001,dr.jones@example-dental.test,2026-11-26 14:30:00,Compliant,True,Windows 11,23H2,Corporate
+EX-DENTAL-LT02,LT002,hygienist@example-dental.test,2026-10-15 08:00:00,Compliant,True,Windows 10,22H2,Corporate
+EX-DENTAL-DT02,DT002,office.mgr@example-dental.test,2026-11-28T07:45:00Z,NonCompliant,True,Windows 11,23H2,Corporate
+EX-DENTAL-DT03,DT003,dr.lee@example-dental.test,2026-11-27 10:00:00,Compliant,False,Windows 11,23H2,Corporate
+EX-DENTAL-LT03,LT003,assistant@example-dental.test,11/20/2026 02:30:00 PM,Compliant,True,macOS,14.6,Corporate
+EX-DENTAL-DT04,DT004,dr.patel@example-dental.test,2026-11-27 11:00:00,Compliant,True,Windows 11,23H2,Corporate
+EX-DENTAL-LT04,LT004,dr.jones@example-dental.test,2026-11-25 16:00:00,Compliant,True,Windows 11,23H2,Corporate
+EX-DENTAL-DT05,DT005,NEW-HIRE@example-dental.test,2026-11-28 08:00:00,Compliant,True,Windows 11,23H2,Corporate
+EX-DENTAL-DT06,DT006,dr.wilson@example-dental.test,2026-11-20 09:00:00,Compliant,True,Windows 11,23H2,Corporate
+EX-DENTAL-UNREG,UNREG001,temp@example-dental.test,2026-11-27 12:00:00,Compliant,True,Windows 11,23H2,Corporate
+EX-DENTAL-DUP,DT001,duplicate@example-dental.test,2026-11-27 13:00:00,Compliant,True,Windows 11,23H2,Corporate
