@@ -1,0 +1,5 @@
+action,email,first_name,last_name,manager_email,ou,groups,license_sku,last_day
+leave,alice.chen@example-dental.test,Alice,Chen,bob.martinez@example-dental.test,/Clinical,clinicians;calendar-access,,2026-12-11
+leave,david.park@example-dental.test,David,Park,bob.martinez@example-dental.test,/Admin,admins;billing,,2026-12-18
+join,emma.wilson@example-dental.test,Emma,Wilson,,/Front Desk,reception;calendar-access,workspacebusinessstarter,
+join,frank.okeefe@example-dental.test,Frank,O'Keefe,,/Clinical,clinicians;xray-access,workspacebusinessstarter,
